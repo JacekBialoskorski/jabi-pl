@@ -17,7 +17,7 @@
   },
   "homepage": "https://github.com/JacekBialoskorski/jabi-pl#readme",
   "dependencies": {
-    "autoprefixer": "^10.7.0",
+    "autoprefixer": "^10.7.1",
     "postcss-cli": "^12.0.0"
   },
   "devDependencies": {
